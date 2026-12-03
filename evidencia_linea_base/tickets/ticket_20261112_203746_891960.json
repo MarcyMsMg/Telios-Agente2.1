@@ -1,0 +1,5 @@
+{
+  "agente": "Telios NubePyme Support Agent v2 (Observable)",
+  "resultado": "**1. Tipo de Problema**\n\nProblema: Error HTTP 401 en Webpay en producción.\n\n**2. Posible Causa Raíz**\n\nError HTTP 401 en Webpay ocurre cuando las credenciales del ambiente de integración se usan en producción o cuando la API Key tiene espacios.\n\n**3. Pasos de Solución Recomendados**\n\n1. Reemplazar el identificador de llave y el secreto de API por los de producción.\n2. Revisar que no tengan espacios.\n\n**4. Fuentes Consultadas**\n\n* Manual de Webpay: [fuente: manual_webpay.txt]\n\n**5. Borrador de Respuesta para el Cliente**\n\nEquipo de Soporte Telios\n\nEstimado Cliente Juan Pérez,\n\nAgradezco su reporte de Error HTTP 401 en Webpay al pasar a producción. Para solucionar este problema, te recomiendo los siguientes pasos:\n\n1. Reemplazar el identificador de llave y el secreto de API por los de producción.\n2. Revisar que no tengan espacios.\n\nSi tiene alguna pregunta o necesita más ayuda, no dude en hacérmelo saber.\n\nAtentamente,\nEquipo de Soporte Telios",
+  "estado": "RESUELTO_O_DRAFT"
+}

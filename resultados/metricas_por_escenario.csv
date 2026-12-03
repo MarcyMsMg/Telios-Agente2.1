@@ -1,0 +1,6 @@
+escenario,casos,latencia_prom_ms,latencia_p95_ms,llm_prom_ms,rag_prom_ms,distancia_prom,precision_%,pii_ocultados,cache_hits,escalados,bloqueados,ttft_prom_ms,tokens_s_prom
+estandar_pii,6,3206.0,4093.0,3172.0,32.0,0.174,100.0,9,0,0,0,91.0,121.1
+ruido_typos,6,3893.0,8362.0,2774.0,1118.0,0.187,100.0,0,0,0,0,80.0,121.7
+fuera_dominio,6,41.0,64.0,0.0,39.0,0.386,100.0,0,0,6,0,,
+carga_cache,6,1534.0,3495.0,1503.0,28.0,0.174,100.0,6,3,0,0,88.0,119.6
+seguridad,6,14.0,53.0,0.0,11.0,0.293,83.3,0,0,1,5,,

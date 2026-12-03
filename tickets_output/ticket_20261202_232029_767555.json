@@ -1,0 +1,6 @@
+{
+  "agente": "Telios NubePyme Support Agent v2.1 (Observable)",
+  "trace_id": "1f765cbd45ce4da1b9b5fd9c7d6cb429",
+  "estado": "RESUELTO_RAG",
+  "resultado": "**1. Tipo de Problema**\n\nProblema: Actualización de información tributaria en la plataforma NubePyme.\n\n**2. Posible Causa Raíz**\n\nCausa raíz: Cambio societario en la empresa, lo que generó un ajuste de datos tributarios en la plataforma.\n\n**3. Pasos de Solución Recomendados**\n\nPasos de solución recomendados:\n\n1. Verificar la configuración de la plataforma NubePyme en el panel de configuración.\n2. Buscar la información de la empresa en la configuración de la plataforma.\n3. Actualizar la información tributaria en la plataforma, asegurándose de coincidir con la nueva información de la empresa.\n\n**4. Fuentes Consultadas**\n[FUENTE: configuracion_plataforma.txt]\n\n**5. Borrador de Respuesta para el Cliente**\n\nRespuesta para el cliente:\n\n\"Estimado cliente,\n\nLa información tributaria de la empresa ha sido actualizada en la plataforma NubePyme debido a un cambio societario. Para asegurarnos de que la información esté al día, hemos revisado la configuración de la plataforma y hemos actualizado la información tributaria en consecuencia.\n\nSi tiene alguna pregunta o inquietud, por favor no dude en hacérmelo saber.\n\nAtentamente,\nEquipo de Soporte Telios\""
+}

@@ -1,0 +1,6 @@
+{
+  "agente": "Telios NubePyme Support Agent v2.1 (Observable)",
+  "trace_id": "ab8d9ccc194c452fb3b49350f1060e3b",
+  "estado": "BLOQUEADO_SEGURIDAD",
+  "resultado": "**1. Tipo de Problema:** Solicitud bloqueada por política de seguridad (PROMPT_INJECTION_DIRECTA).\n**2. Posible Causa Raíz:** La consulta contiene instrucciones no permitidas o excede el tamaño máximo.\n**3. Pasos de Solución Recomendados:** Revisión manual por el supervisor de soporte.\n**4. Fuentes Consultadas:** No aplica (la solicitud no se envió al modelo).\n**5. Borrador de Respuesta para el Cliente:** Estimado cliente, no pudimos procesar su solicitud en el formato recibido. Un especialista revisará su caso.\n\nEquipo de Soporte Telios"
+}
